@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 환경
+.env
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# 배치 파일
+*.bat
+
+# 기타
+*.log
+.DS_Store
+
+# 불필요한 파일들
+calculate_teams.py
+check_*.py
+prepare_monthly_data.py
+dashboard.py
+*.code-workspace
+시공비_누락_품목.xlsx
