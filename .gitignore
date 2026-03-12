@@ -4,27 +4,28 @@ __pycache__/
 *$py.class
 *.so
 .Python
-
-# 환경
-.env
-venv/
 env/
+venv/
+ENV/
 
-# IDE
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# 배치 파일
-*.bat
-
-# 기타
-*.log
+# OS
 .DS_Store
+Thumbs.db
 
 # 불필요한 파일들
-calculate_teams.py
+*.bat
 check_*.py
-prepare_monthly_data.py
+analyze_data.py
 dashboard.py
-*.code-workspace
-시공비_누락_품목.xlsx
+dashboard_v2.py
+dashboard_v3_monthly.py
+NEW추출.code-workspace
